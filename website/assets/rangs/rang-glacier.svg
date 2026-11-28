@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Emblème du rang Glacier">
+<defs><clipPath id="c-glacier"><circle cx="120" cy="120" r="92"/></clipPath></defs>
+<circle cx="120" cy="120" r="105" fill="#141A18"/>
+<g clip-path="url(#c-glacier)"><rect x="0" y="0" width="240" height="240" fill="#17252B"/>
+<circle cx="60" cy="74" r="2" fill="#EEF1EC" opacity="0.8"/><circle cx="86" cy="58" r="1.5" fill="#EEF1EC" opacity="0.8"/><circle cx="170" cy="60" r="2" fill="#EEF1EC" opacity="0.8"/><circle cx="190" cy="92" r="1.5" fill="#EEF1EC" opacity="0.8"/><circle cx="146" cy="46" r="1.6" fill="#EEF1EC" opacity="0.8"/><circle cx="58" cy="110" r="1.4" fill="#EEF1EC" opacity="0.8"/>
+<path d="M20 196 L120 64 L220 196 V230 H20 Z" fill="#46606A"/>
+<path d="M120 64 L220 196 L170 196 L124 110 Z" fill="#344B54"/>
+<path d="M120 64 L152 106 L138 102 L128 116 L116 100 L102 112 L94 98 Z" fill="#EEF1EC"/>
+<path d="M104 112 L116 100 L128 116 L138 102 L150 104 C146 140 158 168 150 200 L112 200 C104 168 112 140 104 112 Z" fill="#C2E6EC"/>
+<path d="M118 130 C116 150 124 170 120 196" stroke="#9CC3C9" stroke-width="2.5" fill="none"/>
+<path d="M134 128 C138 150 132 172 138 196" stroke="#9CC3C9" stroke-width="2.5" fill="none"/>
+<path d="M20 196 Q120 184 220 196 V230 H20 Z" fill="#9CC3C9"/>
+</g>
+<circle cx="120" cy="120" r="99" fill="none" stroke="#C2E6EC" stroke-width="8"/>
+<circle cx="120" cy="120" r="92" fill="none" stroke="#141A18" stroke-width="2" opacity="0.6"/>
+<circle cx="173.1" cy="219.8" r="3.6" fill="#C2E6EC"/><circle cx="147.3" cy="229.6" r="3.6" fill="#C2E6EC"/><circle cx="120.0" cy="233.0" r="3.6" fill="#C2E6EC"/><circle cx="92.7" cy="229.6" r="3.6" fill="#C2E6EC"/><circle cx="66.9" cy="219.8" r="3.6" fill="#C2E6EC"/>
+</svg>

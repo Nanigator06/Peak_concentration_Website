@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Emblème du rang Alpage">
+<defs><clipPath id="c-alpage"><circle cx="120" cy="120" r="92"/></clipPath></defs>
+<circle cx="120" cy="120" r="105" fill="#141A18"/>
+<g clip-path="url(#c-alpage)"><rect x="0" y="0" width="240" height="240" fill="#1B2721"/>
+<circle cx="78" cy="78" r="15" fill="#F2CF7E" opacity="0.8"/>
+<path d="M20 140 L92 72 L128 106 L162 80 L220 136 V230 H20 Z" fill="#3E4C46"/>
+<path d="M92 72 L108 87 L100 92 L92 86 L84 93 L78 85 Z" fill="#EEF1EC"/>
+<path d="M162 80 L176 93 L168 97 L160 92 L152 96 Z" fill="#EEF1EC"/>
+<path d="M20 162 Q80 136 132 154 Q182 140 220 152 V230 H20 Z" fill="#7FA36B"/>
+<path d="M20 180 Q90 160 150 176 Q196 166 220 172 V230 H20 Z" fill="#A6CF8E"/>
+<circle cx="62" cy="188" r="2.6" fill="#F2CF7E"/><circle cx="84" cy="200" r="2.6" fill="#EEF1EC"/><circle cx="104" cy="184" r="2.6" fill="#F2CF7E"/><circle cx="138" cy="196" r="2.6" fill="#EEF1EC"/><circle cx="160" cy="186" r="2.6" fill="#F2CF7E"/><circle cx="178" cy="202" r="2.6" fill="#EEF1EC"/><circle cx="120" cy="206" r="2.6" fill="#F2CF7E"/><circle cx="74" cy="176" r="2.6" fill="#EEF1EC"/>
+</g>
+<circle cx="120" cy="120" r="99" fill="none" stroke="#A6CF8E" stroke-width="8"/>
+<circle cx="120" cy="120" r="92" fill="none" stroke="#141A18" stroke-width="2" opacity="0.6"/>
+<circle cx="147.3" cy="229.6" r="3.6" fill="#A6CF8E"/><circle cx="120.0" cy="233.0" r="3.6" fill="#A6CF8E"/><circle cx="92.7" cy="229.6" r="3.6" fill="#A6CF8E"/>
+</svg>

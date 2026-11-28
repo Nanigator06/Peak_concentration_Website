@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Peak Concentration — le sommet se mérite</title>
+  <meta name="description" content="Peak Concentration est une application de concentration gamifiée : lance un minuteur, pose ton téléphone, gagne des points et monte de la Vallée jusqu'au Peak.">
+  <meta name="theme-color" content="#141A18">
+  <meta property="og:title" content="Peak Concentration">
+  <meta property="og:description" content="Lance un minuteur, pose ton téléphone, monte jusqu'au sommet.">
+  <meta property="og:image" content="assets/icon.png">
+  <link rel="icon" type="image/svg+xml" href="assets/logo-peak.svg">
+  <link rel="apple-touch-icon" href="assets/icon.png">
+  <link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="Peak Concentration, accueil">
+        <img src="assets/logo-peak.svg" alt="" width="40" height="40">
+        <span class="brand-name"><strong>Peak</strong><span>CONCENTRATION</span></span>
+      </a>
+      <nav class="nav" aria-label="Navigation principale">
+        <a class="nav-link" href="#principe">Principe</a>
+        <a class="nav-link" href="#rangs">Rangs</a>
+        <a class="nav-link" href="#fonctionnalites">Fonctionnalités</a>
+        <a class="nav-link" href="confidentialite.html">Confidentialité</a>
+        <a class="btn btn-primary btn-sm" href="#telecharger">Télécharger</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <!-- ========== HERO ========== -->
+    <section class="hero">
+      <div class="wrap">
+        <div>
+          <span class="eyebrow">Application de concentration</span>
+          <h1>Pose le téléphone.<br><em>Monte au sommet.</em></h1>
+          <p class="lead">Lance un minuteur et reste concentré. Si tu quittes l'appli avant la fin, la session est perdue. Chaque session réussie te rapporte des points et te fait grimper, de la Vallée jusqu'au Peak.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#telecharger">
+              <svg width="16" height="16" viewBox="0 0 18 18" aria-hidden="true"><path d="M5 3 L15 9 L5 15 Z" fill="currentColor"/></svg>
+              Commencer l'ascension
+            </a>
+            <a class="btn btn-ghost" href="#principe">Comment ça marche</a>
+          </div>
+          <p class="hero-note">
+            <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 7 V11.5 M8 4.6 V5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            Bientôt sur iPhone et Android
+          </p>
+        </div>
+
+        <div class="hero-phone">
+          <div class="phone" role="img" aria-label="Écran de l'application pendant une session : il reste 31 minutes 47 sur 45, plus 120 points à l'arrivée">
+            <div class="phone-screen" aria-hidden="true">
+              <div class="phone-top">
+                <div>
+                  <div class="t1">SESSION EN COURS</div>
+                  <div class="t2">45 min · Concentration</div>
+                </div>
+                <span class="chip-standby">
+                  <svg width="11" height="11" viewBox="0 0 16 16"><path d="M11.5 10.5 A5.5 5.5 0 1 1 6 2.5 A4.4 4.4 0 0 0 11.5 10.5 Z" fill="currentColor"/></svg>
+                  Veille autorisée
+                </span>
+              </div>
+              <div class="dial">
+                <svg viewBox="0 0 300 300" width="230" height="230">
+                  <circle cx="150" cy="150" r="138" fill="none" stroke="#26312D" stroke-width="10"/>
+                  <circle cx="150" cy="150" r="138" fill="none" stroke="#7FA36B" stroke-width="10" stroke-linecap="round" stroke-dasharray="612 867" transform="rotate(-90 150 150)"/>
+                  <circle cx="150" cy="12" r="7" fill="#EEF1EC"/>
+                </svg>
+                <div class="dial-face">
+                  <span class="dial-time">31:47</span>
+                  <span class="dial-sub">restantes</span>
+                  <span class="dial-pts">+120 pts à l'arrivée</span>
+                </div>
+              </div>
+              <div class="phone-quote">
+                <b>Le sommet se mérite.</b>
+                <span>Pose le téléphone, respire.</span>
+              </div>
+              <div class="phone-abort">ABANDONNER</div>
+              <svg class="phone-ridge" viewBox="0 0 390 260" preserveAspectRatio="none"><path d="M0 150 L60 92 L104 128 L170 52 L222 110 L262 80 L330 140 L390 104 L390 260 L0 260 Z" fill="#1A221F"/><path d="M0 196 L48 168 L118 200 L196 150 L268 196 L326 170 L390 190 L390 260 L0 260 Z" fill="#1E2724"/></svg>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <svg class="hero-ridge" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 140 L120 90 L210 124 L340 40 L450 110 L540 76 L680 132 L800 60 L930 120 L1030 84 L1160 138 L1290 70 L1440 120 V220 H0 Z" fill="#171E1B"/>
+        <path d="M340 40 L366 62 L352 60 L340 70 L328 60 Z" fill="#26312D"/>
+        <path d="M800 60 L824 80 L810 78 L800 88 L790 78 Z" fill="#26312D"/>
+        <path d="M0 180 L150 150 L300 176 L470 132 L620 172 L760 146 L930 180 L1100 140 L1260 170 L1440 150 V220 H0 Z" fill="#0E1311"/>
+      </svg>
+    </section>
+
+    <!-- ========== PRINCIPE ========== -->
+    <section class="section section-alt" id="principe">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Le principe</span>
+          <h2>Trois gestes, une seule règle : ne pas sortir.</h2>
+        </div>
+        <div class="steps">
+          <article class="card step">
+            <div class="step-icon is-action">
+              <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 9 V13 L15 15 M10 3 H14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </div>
+            <span class="step-num">01</span>
+            <h3>Choisis ta durée</h3>
+            <p>25, 45, 60 ou 90 minutes, ou une durée sur mesure entre 5 et 120 min. Tu peux aussi enchaîner des cycles de travail et de pause.</p>
+          </article>
+          <article class="card step">
+            <div class="step-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10.5 18.5 H13.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </div>
+            <span class="step-num">02</span>
+            <h3>Pose ton téléphone</h3>
+            <p>L'écran peut se mettre en veille. Mais si tu ouvres une autre appli, la session est annulée et ne rapporte rien.</p>
+          </article>
+          <article class="card step">
+            <div class="step-icon is-reward">
+              <svg width="24" height="24" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5 L9.9 6 L14.5 6.3 L11 9.3 L12.1 14 L8 11.5 L3.9 14 L5 9.3 L1.5 6.3 L6.1 6 Z" fill="currentColor"/></svg>
+            </div>
+            <span class="step-num">03</span>
+            <h3>Gagne des points</h3>
+            <p>Chaque session terminée te rapporte des points, valide tes défis et te fait monter de rang au fil de la saison.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FOCUS LOCK ========== -->
+    <section class="section" id="focus-lock">
+      <div class="wrap lock">
+        <div>
+          <div class="section-head" style="margin-bottom:0">
+            <span class="eyebrow">Focus Lock</span>
+            <h2>Pas de raccourci vers le sommet.</h2>
+            <p class="lead">Le serveur fait foi : les points ne sont attribués qu'à une session réellement terminée.</p>
+          </div>
+          <div class="lock-list">
+            <div class="lock-row">
+              <span class="ico ico-ok"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M4 9.5 L7.5 13 L14 5.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <div><b>Session terminée</b><span>Points crédités, défis et trophées mis à jour.</span></div>
+            </div>
+            <div class="lock-row">
+              <span class="ico ico-standby"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M11.5 10.5 A5.5 5.5 0 1 1 6 2.5 A4.4 4.4 0 0 0 11.5 10.5 Z" fill="currentColor"/></svg></span>
+              <div><b>Mise en veille</b><span>Autorisée : verrouille ton écran, la session continue.</span></div>
+            </div>
+            <div class="lock-row">
+              <span class="ico ico-fail"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4 L12 12 M12 4 L4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+              <div><b>Sortie de l'appli ou abandon</b><span>Session annulée, 0 point. À partir de Glacier : −20 PTS.</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <table class="points-table">
+            <caption><span class="eyebrow">Barème des points</span></caption>
+            <thead><tr><th scope="col">Durée</th><th scope="col">Points</th></tr></thead>
+            <tbody>
+              <tr><td>25 min</td><td class="pts">+60</td></tr>
+              <tr><td>45 min</td><td class="pts">+120</td></tr>
+              <tr><td>60 min</td><td class="pts">+170</td></tr>
+              <tr><td>90 min</td><td class="pts">+280</td></tr>
+            </tbody>
+          </table>
+          <p class="points-foot">Durée personnalisée : points calculés entre les paliers. En mode Cycles, multiplicateur jusqu'à <span class="mono">×1,5</span>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== RANGS ========== -->
+    <section class="section section-alt" id="rangs">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Les rangs</span>
+          <h2>De la Vallée au Peak.</h2>
+          <p class="lead">Six étapes d'altitude. Chacune se gravit en trois divisions (III, II, I) de 300 points. Le Peak se gagne à 4 500 points.</p>
+        </div>
+        <ol class="ranks" role="list">
+          <li class="rank"><img src="assets/rangs/rang-vallee.svg" alt="" width="112" height="112" loading="lazy"><b>Vallée</b><span class="mono">0 PTS</span></li>
+          <li class="rank"><img src="assets/rangs/rang-foret.svg" alt="" width="112" height="112" loading="lazy"><b>Forêt</b><span class="mono">900 PTS</span></li>
+          <li class="rank"><img src="assets/rangs/rang-alpage.svg" alt="" width="112" height="112" loading="lazy"><b>Alpage</b><span class="mono">1 800 PTS</span></li>
+          <li class="rank"><img src="assets/rangs/rang-crete.svg" alt="" width="112" height="112" loading="lazy"><b>Crête</b><span class="mono">2 700 PTS</span></li>
+          <li class="rank"><img src="assets/rangs/rang-glacier.svg" alt="" width="112" height="112" loading="lazy"><b>Glacier</b><span class="mono">3 600 PTS</span></li>
+          <li class="rank is-peak"><img src="assets/rangs/rang-peak.svg" alt="" width="112" height="112" loading="lazy"><b>Peak</b><span class="mono">4 500 PTS</span></li>
+        </ol>
+        <div class="ranks-foot">
+          <span><strong>Saisons de 2 mois</strong> : chaque saison est une nouvelle ascension.</span>
+          <span><strong>20 sessions réussies</strong> dans la saison pour débloquer les récompenses.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FONCTIONNALITÉS ========== -->
+    <section class="section" id="fonctionnalites">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Dans l'appli</span>
+          <h2>Tout pour tenir la distance.</h2>
+        </div>
+        <div class="features">
+          <article class="card feature">
+            <span class="tag">Cycles</span>
+            <h3>Des méthodes de travail prêtes</h3>
+            <p>Alterne travail et pause, avec une notification à chaque changement de phase.</p>
+            <ul>
+              <li>Pomodoro 25/5, Sprint 20/5, 50/10, 52/17, Ultradien 90/20</li>
+              <li>Jusqu'à 5 méthodes personnalisées</li>
+            </ul>
+          </article>
+          <article class="card feature">
+            <span class="tag">Respirer</span>
+            <h3>Cinq exercices guidés</h3>
+            <p>Un cercle animé et une vibration à chaque phase, pour te reconcentrer ou décompresser. Une minute avant une session, ou quand tu veux.</p>
+          </article>
+          <article class="card feature">
+            <span class="tag">Défis</span>
+            <h3>Quatre défis par jour</h3>
+            <p>Un par niveau, de Facile à Extrême, renouvelés à minuit. S'y ajoutent les défis de saison et des événements ponctuels.</p>
+          </article>
+          <article class="card feature">
+            <span class="tag">Classement</span>
+            <h3>National et mondial</h3>
+            <p>Ton rang, ton Top %, l'écart avec tes voisins directs. Ta ligne reste épinglée pour toujours savoir où tu en es.</p>
+          </article>
+          <article class="card feature">
+            <span class="tag">Amis &amp; trophées</span>
+            <h3>Grimpe en cordée</h3>
+            <p>Ajoute tes amis pour suivre leur progression et collectionne des trophées au fil de tes sessions.</p>
+          </article>
+          <article class="card feature">
+            <span class="tag">Statistiques</span>
+            <h3>Ta semaine en un coup d'œil</h3>
+            <p>Temps de concentration, sessions réussies, exercices de respiration : vois ce qui marche pour toi.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== TÉLÉCHARGER ========== -->
+    <section class="section section-alt" id="telecharger">
+      <div class="wrap cta-band">
+        <img src="assets/logo-peak.svg" alt="" width="120" height="120">
+        <h2>Prêt pour l'ascension ?</h2>
+        <p class="lead">Peak Concentration arrive bientôt sur iPhone et Android.</p>
+        <!-- Remplacer href="#" et aria-disabled par les liens des stores une fois l'appli publiée -->
+        <div class="store-badges">
+          <a class="store" href="#" aria-disabled="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.5 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.9-1.7 0-3.3 1-4.2 2.5-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.3.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.8-1.1-2.8-4.2zM13.9 5.1c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg>
+            <span><small>Bientôt sur l'</small><b>App Store</b></span>
+          </a>
+          <a class="store" href="#" aria-disabled="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3.6 2.3c-.3.3-.4.7-.4 1.2v17c0 .5.1.9.4 1.2l9.4-9.7L3.6 2.3zm10.8 11.1 2.6 2.7-11.3 6.4c-.4.2-.8.3-1.1.2l9.8-9.3zm3.9-3.8 3 1.7c.9.5.9 1.9 0 2.4l-3.1 1.8-2.9-3 3-2.9zM4.9 1.3c.4-.1.8 0 1.2.2l11.3 6.4-2.9 2.8-9.6-9.4z"/></svg>
+            <span><small>Bientôt sur</small><b>Google Play</b></span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 Peak Concentration</span>
+      <nav class="footer-links" aria-label="Liens légaux">
+        <a href="confidentialite.html">Politique de confidentialité</a>
+        <a href="confidentialite.html#suppression">Supprimer mon compte</a>
+        <a href="confidentialite.html#contact">Contact</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

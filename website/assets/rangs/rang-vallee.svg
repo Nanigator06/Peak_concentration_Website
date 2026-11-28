@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Emblème du rang Vallée">
+<defs><clipPath id="c-vallee"><circle cx="120" cy="120" r="92"/></clipPath></defs>
+<circle cx="120" cy="120" r="105" fill="#141A18"/>
+<g clip-path="url(#c-vallee)"><rect x="0" y="0" width="240" height="240" fill="#1A231E"/>
+<circle cx="164" cy="88" r="13" fill="#C9D8B8" opacity="0.55"/>
+<path d="M20 148 Q66 108 118 138 Q170 106 220 142 V230 H20 Z" fill="#2B3A29"/>
+<path d="M20 168 Q78 132 128 162 Q182 140 220 158 V230 H20 Z" fill="#44603A"/>
+<path d="M20 190 Q88 168 140 186 Q190 172 220 184 V230 H20 Z" fill="#7A9C63"/>
+<path d="M104 230 C92 206 140 196 121 181 C107 170 131 162 123 152 L127 152 C138 162 116 171 130 181 C152 197 114 206 134 230 Z" fill="#9CC3C9" opacity="0.9"/>
+</g>
+<circle cx="120" cy="120" r="99" fill="none" stroke="#7A9C63" stroke-width="8"/>
+<circle cx="120" cy="120" r="92" fill="none" stroke="#141A18" stroke-width="2" opacity="0.6"/>
+<circle cx="120.0" cy="233.0" r="3.6" fill="#7A9C63"/>
+</svg>
